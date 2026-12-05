@@ -1,8 +1,8 @@
 const prefix = "coachplan:";
-const version = "6d3b6a1b984a5ef992";
+const version = "e138c8a8317eb6c4f8";
 const cacheName = prefix + self.registration.scope + ':' + version;
 const index = new URL('index.html', self.registration.scope).href;
-const files = new Set(["assets/esm-BOBvcXOj.js","assets/esm-Bc-2l_on.js","assets/esm-DBz92gRL.js","assets/field-YWL_XjI4.js","assets/index-B3OuKJ07.css","assets/index-C9jZi2A4.js","assets/web-Bx4Vks6v.js","assets/web-INvIbfV8.js","assets/web-QKFs8qYu.js","assets/zip-BegWk9xZ.js","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"].map(path => new URL(path, self.registration.scope).href));
+const files = new Set(["assets/esm-B8LZjMb5.js","assets/esm-DApqG-Eu.js","assets/esm-DbhhAqVJ.js","assets/field-D9ytkCEg.js","assets/index-DYuKbBQt.css","assets/index-Dw0NiOAa.js","assets/web-B3GfmtQO.js","assets/web-CImWKioI.js","assets/web-ZZWwf8ww.js","assets/zip-D5aVy9PH.js","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"].map(path => new URL(path, self.registration.scope).href));
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...files].map(url => new Request(url, { cache: 'reload' })))));
 });
