@@ -1,12 +1,12 @@
 {
   "id": "./",
-  "name": "CoachPlan – Allenamenti di futsal",
-  "short_name": "CoachPlan",
+  "name": "Misterlab – Allenamenti di futsal",
+  "short_name": "Misterlab",
   "lang": "it",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#122a24",
+  "theme_color": "#12204a",
   "background_color": "#f2f5ee",
   "icons": [
     { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
