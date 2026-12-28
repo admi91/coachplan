@@ -1,8 +1,8 @@
 const prefix = "coachplan:";
-const version = "c11565a2bc9fb1c618";
+const version = "fab243b95974f14dbf";
 const cacheName = prefix + self.registration.scope + ':' + version;
 const index = new URL('index.html', self.registration.scope).href;
-const files = new Set(["assets/esm-BSxSAnsg.js","assets/esm-BTTtmdOa.js","assets/esm-CB0VBh9P.js","assets/field-DtKeFzNq.js","assets/index-DWSLxgne.css","assets/index-LFUJcc5Q.js","assets/misterlab-logo-header-CaAc3cfy.png","assets/web-CQZ7Vgto.js","assets/web-DWxk4OvT.js","assets/web-DyT95cct.js","assets/zip-XQ2mXpi5.js","favicon.png","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest"].map(path => new URL(path, self.registration.scope).href));
+const files = new Set(["assets/esm-9E_iDzwl.js","assets/esm-CQbwhu-P.js","assets/esm-DX6dSnmL.js","assets/field-BrgK9J1P.js","assets/index-CDBPczUh.css","assets/index-T9oq_JAp.js","assets/misterlab-logo-header-CaAc3cfy.png","assets/web-B8DSrsW7.js","assets/web-CnlbBSoN.js","assets/web-oYg4oN7w.js","assets/zip-BoaTskmU.js","favicon.png","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest"].map(path => new URL(path, self.registration.scope).href));
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...files].map(url => new Request(url, { cache: 'reload' })))));
 });
